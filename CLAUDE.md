@@ -13,6 +13,8 @@
 - **Karakterler:** MetaHuman (Creator + Animator).
 - **Ortam:** Landscape + World Partition; ileride fotogrametri (RealityScan).
 - **Ses:** MetaSounds.
+- **Editör bağlantısı:** UE 5.9 editörü `http://localhost:8000/mcp` adresinde MCP sunucusu açar; `.mcp.json` içinde `unreal` adıyla tanımlı. Editör kapalıyken bu araçlar çalışmaz.
+- **Graybox:** `Content/Python/kale_build_graybox.py` → `/Game/Kale/Maps/L_Proto_Village`. Yeniden çalıştırınca "Graybox/Lighting/Gameplay" klasörlerindeki aktörler baştan kurulur.
 - **Version control:** Git + Git LFS (`.uasset`, `.umap`, texture/audio LFS'te).
 - **PS5 notu:** Konsol paketleme için kaynak koddan derlenmiş motor gerekir. Bu iş Sony PlayStation Partners onayından sonra yapılacak. Şimdilik projeyi binary build ile geliştir, motor sürümünü değiştirme.
 
